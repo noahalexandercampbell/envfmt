@@ -1,8 +1,7 @@
 from __future__ import annotations
 
 import re
-from typing import Iterable, List, Optional
-
+from collections.abc import Iterable
 
 class EnvEntry:
     __slots__ = ("key", "value", "comment", "export", "blank")
@@ -60,8 +59,8 @@ def _quote_value(value: str) -> str:
     return value
 
 
-def parse_text(text: str) -> List[EnvEntry]:
-    entries: List[EnvEntry] = []
+def parse_text(text: str) -> list[EnvEntry]:
+    entries: list[EnvEntry] = []
     for raw_line in text.splitlines():
         line = raw_line.rstrip("\n").rstrip("\r")
         if line.strip() == "":
@@ -95,7 +94,7 @@ def format_entries(
     drop_blank: bool = False,
     drop_comments: bool = False,
 ) -> str:
-    lines: List[str] = []
+    lines: list[str] = []
     working = list(entries)
 
     if drop_blank:
@@ -152,7 +151,7 @@ def format_entries(
 
 
 def text_has_trailing_newline(
-    entries: List[EnvEntry],
+    entries: list[EnvEntry],
     drop_blank: bool,
     drop_comments: bool,
 ) -> bool:

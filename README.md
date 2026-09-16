@@ -57,6 +57,10 @@ envfmt/
   pyproject.toml
 ```
 
-## Tags / Keywords
+## Contributing
 
-dotenv, env, formatter, cli, python, shell, configuration, developer-tools
+Issues and pull requests are welcome. Run the test suite with:
+
+```bash
+python -m pytest
+```

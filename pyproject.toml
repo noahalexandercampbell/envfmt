@@ -7,14 +7,21 @@ name = "envfmt"
 version = "0.1.0"
 description = "Format .env files with consistent casing, quoting, and sorting."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "WeeklyProjects", email = "weekly@example.com" }]
-keywords = ["dotenv", "env", "formatter", "cli"]
+authors = [{ name = "Dr. Noah Alexander Campbell", email = "292663496+noahalexandercampbell@users.noreply.github.com" }]
+keywords = ["dotenv", "env", "formatter", "cli", "python", "shell", "configuration", "developer-tools"]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
 ]
 dependencies = []
 
