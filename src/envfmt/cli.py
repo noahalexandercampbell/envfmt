@@ -4,7 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from envfmt.formatter import format_text, format_file
+from envfmt.formatter import format_text
 
 
 def build_parser() -> argparse.ArgumentParser:

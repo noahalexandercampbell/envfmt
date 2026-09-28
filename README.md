@@ -48,13 +48,14 @@ envfmt --diff .env
 
 ## Project Structure
 
-```
+```text
 envfmt/
   src/envfmt/__init__.py
-  src/envfmt/formatter.py
   src/envfmt/cli.py
+  src/envfmt/formatter.py
   tests/test_envfmt.py
   pyproject.toml
+  .github/workflows/ci.yml
 ```
 
 ## Contributing
@@ -63,4 +64,10 @@ Issues and pull requests are welcome. Run the test suite with:
 
 ```bash
 python -m pytest
+```
+
+Run the linter with:
+
+```bash
+python -m ruff check .
 ```

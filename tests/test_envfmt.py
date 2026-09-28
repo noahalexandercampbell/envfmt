@@ -7,10 +7,9 @@ import tempfile
 
 from pathlib import Path
 
-import pytest
 
-from envfmt import format_text, format_file, main
-from envfmt.formatter import EnvEntry, parse_text
+from envfmt import format_text, main
+from envfmt.formatter import parse_text
 
 
 def test_parse_basic_assignment():

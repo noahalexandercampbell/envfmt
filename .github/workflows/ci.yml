@@ -26,3 +26,6 @@ jobs:
 
       - name: Run tests
         run: python -m pytest
+
+      - name: Run linter
+        run: python -m ruff check .
