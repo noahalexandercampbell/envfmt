@@ -49,13 +49,14 @@ envfmt --diff .env
 ## Project Structure
 
 ```text
-envfmt/
-  src/envfmt/__init__.py
-  src/envfmt/cli.py
-  src/envfmt/formatter.py
-  tests/test_envfmt.py
-  pyproject.toml
-  .github/workflows/ci.yml
+src/
+  envfmt/__init__.py
+  envfmt/cli.py
+  envfmt/formatter.py
+tests/
+  test_envfmt.py
+pyproject.toml
+.github/workflows/ci.yml
 ```
 
 ## Contributing
